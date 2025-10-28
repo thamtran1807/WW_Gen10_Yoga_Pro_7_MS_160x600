@@ -1,0 +1,2 @@
+# WW_Gen10_Yoga_Pro_7_MS_160x600
+WW_Gen10_Yoga_Pro_7_MS_160x600
